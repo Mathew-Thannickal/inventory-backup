@@ -1,0 +1,16 @@
+Product.class
+POSConsole.class
+DB.class
+DBTest.class
+Logger.class
+Reports.class
+MainMenu.class
+com\example\inventory\InventoryApplication.class
+AdminConsole.class
+com\example\inventory\controller\WebController.class
+com\example\inventory\web\PingController.class
+LoginPage.class
+ProductDAO.class
+com\example\inventory\CorsConfig$1.class
+com\example\inventory\CorsConfig.class
+com\example\inventory\web\InventoryWebController.class
