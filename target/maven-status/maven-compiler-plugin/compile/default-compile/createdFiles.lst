@@ -13,4 +13,5 @@ LoginPage.class
 ProductDAO.class
 com\example\inventory\CorsConfig$1.class
 com\example\inventory\CorsConfig.class
+com\example\inventory\web\HomeController.class
 com\example\inventory\web\InventoryWebController.class

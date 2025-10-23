@@ -7,9 +7,9 @@ import org.springframework.web.bind.annotation.GetMapping;
 @Controller
 public class WebController {
 
-    @GetMapping("/")
+    @GetMapping("/")        // keep this as the only "/"
     public String home(Model model) {
-        model.addAttribute("message", "Welcome to InventoryPro Dashboard!");
-        return "dashboard";  // loads dashboard.html from /templates/
+        model.addAttribute("pageTitle", "Home");
+        return "index";     // templates/index.html
     }
 }
