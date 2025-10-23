@@ -1,0 +1,55 @@
+{
+  "info": {
+    "name": "Inventory API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth Login",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "url": {"raw": "{{baseUrl}}/api/auth/login", "host": ["{{baseUrl}}"], "path": ["api", "auth", "login"]},
+        "body": {"mode": "raw", "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin123\"\n}"}
+      }
+    },
+    {
+      "name": "Products Search",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "{{baseUrl}}/api/products?search=shoe&page=0&size=20&sort=price,desc", "host": ["{{baseUrl}}"], "path": ["api","products"], "query": [
+          {"key":"search","value":"shoe"},
+          {"key":"page","value":"0"},
+          {"key":"size","value":"20"},
+          {"key":"sort","value":"price,desc"}
+        ]}
+      }
+    },
+    {
+      "name": "Top Stock",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "{{baseUrl}}/api/stock/top?limit=5", "host": ["{{baseUrl}}"], "path": ["api","stock","top"], "query": [
+          {"key":"limit","value":"5"}
+        ]}
+      }
+    },
+    {
+      "name": "Public Products",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "{{baseUrl}}/api/products/public", "host": ["{{baseUrl}}"], "path": ["api","products","public"]}
+      }
+    },
+    {
+      "name": "Report Summary",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "{{baseUrl}}/api/reports/summary", "host": ["{{baseUrl}}"], "path": ["api","reports","summary"]}
+      }
+    }
+  ],
+  "variable": [
+    {"key": "baseUrl", "value": "http://localhost:8080"}
+  ]
+}
